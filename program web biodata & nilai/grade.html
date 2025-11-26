@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hitung Nilai</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+    <a href="index.html">Halaman Biodata</a> |
+    <a href="grade.html">Halaman Grade</a>
+    </header>
+
+    <div class="container">
+    
+        <div class="box">
+            <h2>Hitung Grade Akademik</h2>
+
+            Mata Kuliah  
+            <select id="matkul">
+                <option>Pemrograman Web</option>
+                <option>Basis Data</option>
+                <option>Statistik</option>
+            </select>
+
+            Tugas (20%)  
+            <input type="number" id="ntugas">
+
+            Kuis (15%)  
+            <input type="number" id="nkuis">
+
+            UTS (25%)  
+            <input type="number" id="nuts">
+
+            UAS (35%)  
+            <input type="number" id="nuas">
+
+            Absensi (5%)  
+            <input type="number" id="nabsen">
+
+            <button onclick="hitungGrade()">Hitung Grade</button>
+
+            <!-- HASIL -->
+            <div class="result">
+                <h3>Hasil Penilaian</h3>
+                Mata Kuliah: <span id="hasilMatkul"></span> <br>
+                Total Nilai: <span id="hasilTotal"></span> <br>
+                Grade: <span id="hasilGrade"></span>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        Taqiya Rizkipudenta - 202431180 - Praktikum 2 <br>
+        <a href="https://itpln.ac.id" target="_blank">ITPLN</a>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+<!-- 202431180 TAQIYA RIZKIPUDENTA -->
